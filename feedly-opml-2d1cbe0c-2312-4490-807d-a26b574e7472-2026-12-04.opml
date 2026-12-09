@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<opml version="1.0">
+    <head>
+        <title>amina subscriptions in feedly Cloud</title>
+    </head>
+    <body>
+        <outline text="Smartphones et innovations" title="Smartphones et innovations">
+            <outline type="rss" text="The Verge" title="The Verge" xmlUrl="https://www.theverge.com/rss/index.xml" htmlUrl="https://www.theverge.com"/>
+            <outline type="rss" text="GSMArena.com - Latest articles" title="GSMArena.com - Latest articles" xmlUrl="http://www.gsmarena.com/rss-news-reviews.php3" htmlUrl="https://www.gsmarena.com/"/>
+            <outline type="rss" text="Les Numériques - Toute l'actualité, les tests et dossiers, les bons plans" title="Les Numériques - Toute l'actualité, les tests et dossiers, les bons plans" xmlUrl="http://www.lesnumeriques.com/rss.xml" htmlUrl="https://www.lesnumeriques.com/"/>
+            <outline type="rss" text="Frandroid" title="Frandroid" xmlUrl="http://feeds.feedburner.com/frandroid" htmlUrl="https://www.frandroid.com/"/>
+        </outline>
+        <outline text="IA et partenariats stratégiques" title="IA et partenariats stratégiques">
+            <outline type="rss" text="MIT Technology Review" title="MIT Technology Review" xmlUrl="http://www.technologyreview.com/rss/rss.aspx" htmlUrl="https://www.technologyreview.com"/>
+            <outline type="rss" text="Engadget - Technology News &amp; Expert Reviews" title="Engadget - Technology News &amp; Expert Reviews" xmlUrl="https://www.engadget.com/rss.xml" htmlUrl="https://www.engadget.com/"/>
+            <outline type="rss" text="Wired" title="Wired" xmlUrl="http://feeds.wired.com/wired/index" htmlUrl="https://www.wired.com"/>
+            <outline type="rss" text="TechCrunch" title="TechCrunch" xmlUrl="https://techcrunch.com/feed/" htmlUrl="https://techcrunch.com/"/>
+        </outline>
+        <outline text="Véhicules électriques et batteries" title="Véhicules électriques et batteries">
+            <outline type="rss" text="InsideEVs - Articles" title="InsideEVs - Articles" xmlUrl="http://insideevs.com/feed/" htmlUrl="https://insideevs.com/"/>
+            <outline type="rss" text="Electric Cars Report" title="Electric Cars Report" xmlUrl="http://feeds.feedburner.com/ElectricCarsReport" htmlUrl="https://electriccarsreport.com/"/>
+            <outline type="rss" text="Electrek" title="Electrek" xmlUrl="http://electrek.co/feed/" htmlUrl="https://electrek.co/"/>
+            <outline type="rss" text="electrive.net" title="electrive.net" xmlUrl="http://www.electrive.net/feed/" htmlUrl="https://www.electrive.net"/>
+        </outline>
+    </body>
+</opml>
